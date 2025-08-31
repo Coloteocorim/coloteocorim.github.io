@@ -1,0 +1,259 @@
+@media (min-width: 1025px) {
+  /* 6 mục */
+  .grid-item {
+    border: 1px solid #f3f3f3;
+    border-radius: 8px;
+    background: #fff;
+    margin-bottom: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+    transition: box-shadow 0.2s, max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+      margin-bottom 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    min-width: 250px;
+    max-height: 200px;
+    overflow: hidden;
+    padding-bottom: 10px;
+  }
+
+  /*  mở */
+  .grid-item.active {
+    max-height: 800px;
+    margin-bottom: 20px;
+    transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+      margin-bottom 0.5s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.2s;
+  }
+
+  /* Header */
+  .div-2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 28px 20px 28px 20px;
+    cursor: pointer;
+    background: #fff;
+    min-height: 80px;
+    position: relative;
+    transition: min-height 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 80px;
+  }
+
+  /* Tiêu đề */
+  .div-3 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex: unset;
+  }
+
+  .div-3 h3 {
+    margin: 0;
+    font-size: 28px;
+    color: #444;
+    font-weight: 600;
+    transition: font-size 0.2s;
+  }
+
+  /* Icon */
+  .div-4 {
+    margin-left: 18px;
+  }
+
+  .div-4 i {
+    font-size: 38px;
+    color: #d1d1d1;
+    transition: font-size 0.2s;
+  }
+
+  /* nút viewmore */
+  .toggle-btn {
+    background: #fffbe6;
+    border: 2.5px solid #bfa100;
+    color: #bfa100;
+    border-radius: 24px;
+    padding: 4px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, opacity 0.2s, border-color 0.2s;
+    outline: none;
+    margin: 0 0 0 0;
+    font-size: 15px;
+    box-shadow: none;
+    display: inline-block;
+    align-self: flex-start;
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
+    left: 17px;
+    bottom: -9px;
+    transform: translateY(50);
+  }
+
+  .grid-item:hover .toggle-btn,
+  .div-2:hover .toggle-btn {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .toggle-btn:hover {
+    background: #ffd700;
+    color: #fff;
+  }
+
+  /* Ẩn nội dung*/
+  .div-5,
+  .divv-5,
+  .subdiv-txtt {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), padding 0.3s,
+      opacity 0.3s;
+    padding: 0 20px;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* Khi mở */
+  .grid-item.active .div-5,
+  .grid-item.active .divv-5,
+  .grid-item.active .subdiv-txtt {
+    max-height: 600px;
+    padding: 20px;
+    opacity: 1;
+    pointer-events: auto;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), padding 0.3s,
+      opacity 0.3s;
+  }
+
+  /* ngoài lề */
+  #job-info .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px 24px;
+    padding: 0;
+  }
+
+  /* chứng chỉ giải thưởng */
+  #certificate {
+    background: #f5f5f5;
+    padding: 40px 0;
+  }
+
+  #certificate .section-title {
+    text-align: left;
+    margin-left: 0;
+    margin-bottom: 32px;
+    font-size: 28px;
+    font-weight: 600;
+    color: #222;
+    grid-column: 1/-1;
+    width: 100%;
+  }
+
+  /* Ảnh chứng chỉ */
+  .img-grid {
+    width: 300px;
+    /* height: 144px; */
+    /* object-fit: cover; */
+    /* border-radius: 4px; */
+    margin-right: 24px;
+    /* border: 1px solid #eee; */
+    /* background: #fff; */
+  }
+
+  /* Thanh dọc giữa các chứng chỉ */
+  .border-left {
+    border-left: 2px solid #d6c08d;
+    padding-left: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+/* email */
+.nav-bar,
+#about + section,
+#certificate,
+#project,
+#footer,
+#personal-content {
+  display: none;
+}
+
+#email-check {
+  padding-left: 0;
+  margin-left: 2px;
+}
+
+#email-input {
+  display: block;
+  width: 90%;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  margin-bottom: 4px;
+  margin-left: 20px;
+}
+
+.form-text.text-muted {
+  display: block;
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 8px;
+  margin-left: 20px;
+}
+
+#email-error {
+  font-size: 12px;
+  color: #999;
+  margin: 0;
+  margin-left: 20px;
+}
+
+#email-submit {
+  background-color: #337ab7;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+#email-submit:hover {
+  background-color: #286090;
+}
+
+.form-text {
+  color: #b6b5b9;
+}
+#footer .the-last-background {
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;  /* căn giữa ngang */
+  align-items: center;      /* căn giữa dọc */
+  height: 100px;
+}
+
+#footer .passing {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* khoảng cách giữa các cụm icon + chữ */
+}
+
+#footer .passing i {
+  font-size: 27px;
+  color: #199cdb;
+  display: block;
+  text-align: center;
+}
+
+#footer .passing p {
+  margin: 0;
+  font-size: 12px;
+  text-align: center;
+}
+
+}
